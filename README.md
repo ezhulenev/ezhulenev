@@ -7,9 +7,9 @@
 
 ## About me
 
-Building and scaling AI systems and infrastructure - including making **JAX** and **XLA** better and faster—for pre-, post-, and RL training of the **Amazon Ergo** model at **Amazon FMR (Frontier Model Research)**, alongside core [OpenXLA](https://openxla.org/) contributions. Focused on engineering a reliable, reproducible foundation for frontier models at scale.
+Building and scaling AI systems and infrastructure—including making **JAX** and **XLA** better and faster—for pre-, post-, and RL training of the [**Amazon Ergo**](https://www.aboutamazon.com/amazon-ergo) model at **Amazon FMR (Frontier Model Research)**, alongside core [OpenXLA](https://openxla.org/) contributions. Focused on engineering a reliable, reproducible foundation for frontier models at scale.
 
-- Built and scaled **JAX** and **XLA** infrastructure for large-scale pre-, post-, and RL training of **Ergo**, alongside work on high-throughput **inference engines** and the **RL stack**.
+- Built and scaled **JAX** and **XLA** infrastructure for large-scale pre-, post-, and RL training of [**Ergo**](https://www.aboutamazon.com/amazon-ergo), alongside work on high-throughput **inference engines** and the **RL stack**.
 - Previously at Google, where I scaled **XLA:GPU** across tens of thousands of NVIDIA GPUs (thunks, command buffers, asynchronous execution, communication/compute overlap, NCCL collectives and symmetric memory, multi-peer synchronization, dynamic slice fusion, and GPU allocator/buffer-assignment improvements).
 - Also experienced leading work on **XLA:CPU** across modern x86 and Arm CPUs at millions-of-QPS scale and heterogeneous **TPU/GPU + CPU** execution for single JAX programs.
 
