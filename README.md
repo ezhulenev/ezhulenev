@@ -30,16 +30,12 @@ Building and scaling AI systems and infrastructure - including making **JAX** an
 [![JAX](https://img.shields.io/badge/JAX-006D9C?style=for-the-badge&logo=google&logoColor=white)](https://docs.jax.dev/en/latest/)
 [![C++](https://img.shields.io/badge/C%2B%2B-0057B8?style=for-the-badge&logo=cplusplus&logoColor=white)](https://www.open-std.org/jtc1/sc22/wg21/)
 
-<br /><br />
-
 <sub><b>Additional compiler work</b></sub>
 
 [![XLA CPU](https://img.shields.io/badge/XLA%3ACPU-006D9C?style=for-the-badge&logo=llvm&logoColor=white)](https://github.com/openxla/xla/tree/main/xla/backends/cpu)
 [![MLIR](https://img.shields.io/badge/MLIR-004C8C?style=for-the-badge&logo=llvm&logoColor=white)](https://mlir.llvm.org/)
 [![LLVM](https://img.shields.io/badge/LLVM-0057B8?style=for-the-badge&logo=llvm&logoColor=white)](https://llvm.org/docs/)
 [![Python](https://img.shields.io/badge/Python-004C8C?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-
-<br /><br />
 
 <sub><b>Earlier work</b></sub>
 
